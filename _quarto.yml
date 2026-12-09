@@ -10,6 +10,7 @@ project:
     - projects/analytics/followers-to-donors/slides.qmd
   resources:
     - "cv/*.pdf"
+    - "projects/**/*.pdf"
 
 website:
   title: "Ron Stephen Sabilla"

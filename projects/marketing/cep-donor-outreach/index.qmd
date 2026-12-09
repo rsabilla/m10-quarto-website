@@ -59,3 +59,14 @@ Every campaign link is UTM-tagged so GA4 can tie donation-page visits back to th
 | Evaluate | Spring–Summer 2027 | Pre/post comparison, channel and content comparison, message tests |
 
 **Skills:** marketing strategy, content planning, nonprofit fundraising, brand messaging, campaign measurement
+
+## Final Team Presentation
+
+Our CEP Group 4 presentation (Kevin B., Alexa B., Ron S., Brian V.; faculty mentor Dr. Sonya Zhang) covers the full plan for Wellness Ranch: the client background, the industry and customer analysis, the SWOT, and our methods for all four objectives (SEO, GA4 measurement, Google Ad Grants, and donor outreach). It also includes the Giving Tuesday donor campaign I built for AO4.
+
+<a href="CEP-Group4-Wellness-Ranch-Final.pdf" class="btn btn-primary" download>Download PDF ↓</a>
+
+<object data="CEP-Group4-Wellness-Ranch-Final.pdf" type="application/pdf" width="100%" height="700px" style="margin-top:1rem; border:1px solid #E3E8E5; border-radius:12px;">
+  <p>Your browser can't display the PDF here. <a href="CEP-Group4-Wellness-Ranch-Final.pdf">Download the presentation</a> instead.</p>
+</object>
+

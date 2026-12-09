@@ -70,6 +70,7 @@ Leading donor-focused content, impact storytelling, and UTM-tracked outreach cam
 :::
 
 [See my analysis deck →](projects/analytics/followers-to-donors/index.qmd){.btn .btn-primary}
+[View our team's final CEP presentation (PDF) →](projects/marketing/cep-donor-outreach/index.qmd#final-team-presentation){.btn .btn-outline-primary}
 
 ## Career Aspirations
 
@@ -95,7 +96,7 @@ I want to build a career in digital marketing analytics, helping brands and nonp
 
 ::: {.card-box}
 **California State Polytechnic University, Pomona**, Master of Science in Digital Marketing<br>
-*Expected May 2027*
+*Expected Summer 2027*
 
 Relevant coursework: Applied Machine Learning for Marketing (IBM 6540), SQL & BigQuery (IBM 6500)
 :::
