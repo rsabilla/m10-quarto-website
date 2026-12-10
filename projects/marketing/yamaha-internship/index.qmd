@@ -126,6 +126,20 @@ These are the live posts on @dciphotos, so the views and engagement shown are th
 
 :::
 
+### Campaign photo posts
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+```{=html}
+<iframe src="https://www.instagram.com/p/DM7q21YBueg/embed" width="100%" height="640" frameborder="0" scrolling="no" allowtransparency="true" style="border:1px solid #E3E8E5; border-radius:12px;" title="DCI Championship Week photo post"></iframe>
+```
+
+[Jim Ott Award throwback (Aug 4, 2025) ↗](https://www.instagram.com/p/DM7q21YBueg/){target="_blank"}
+:::
+
+:::
+
 ## Published Article: The Legacy of Fred Sanford
 
 I wrote a feature for Yamaha's music educator blog on **Fred Sanford**, a drum corps legend and former Yamaha team member whose name is on DCI's award for the best percussion section. The piece ties Yamaha's history to the DCI audience ahead of Championship Week.
