@@ -86,6 +86,32 @@ views on the top Reel
 
 The four campaign videos earned **15.4K, 44.3K, 12K, and 15.7K+ views** on @dciphotos.
 
+### Watch the campaign Reels
+
+These are the live posts on @dciphotos, so the views and engagement shown are the real, current numbers.
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
+<iframe src="https://www.instagram.com/reel/DMyryctJ3Lq/embed" width="100%" height="560" frameborder="0" scrolling="no" allowtransparency="true" style="border:1px solid #E3E8E5; border-radius:12px;" title=""From the first note to 40 years later" (Jul 31, 2025)"></iframe>
+
+["From the first note to 40 years later" (Jul 31, 2025) ↗](https://www.instagram.com/reel/DMyryctJ3Lq/){target="_blank"}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+<iframe src="https://www.instagram.com/reel/DM1JuI2thpx/embed" width="100%" height="560" frameborder="0" scrolling="no" allowtransparency="true" style="border:1px solid #E3E8E5; border-radius:12px;" title=""Every beat starts here" (Aug 1, 2025)"></iframe>
+
+["Every beat starts here" (Aug 1, 2025) ↗](https://www.instagram.com/reel/DM1JuI2thpx/){target="_blank"}
+:::
+
+::: {.g-col-12 .g-col-md-4}
+<iframe src="https://www.instagram.com/reel/DM-We48veJc/embed" width="100%" height="560" frameborder="0" scrolling="no" allowtransparency="true" style="border:1px solid #E3E8E5; border-radius:12px;" title=""The 40-year journey" (Aug 5, 2025)"></iframe>
+
+["The 40-year journey" (Aug 5, 2025) ↗](https://www.instagram.com/reel/DM-We48veJc/){target="_blank"}
+:::
+
+:::
+
 ## Published Article: The Legacy of Fred Sanford
 
 I wrote a feature for Yamaha's music educator blog on **Fred Sanford**, a drum corps legend and former Yamaha team member whose name is on DCI's award for the best percussion section. The piece ties Yamaha's history to the DCI audience ahead of Championship Week.
