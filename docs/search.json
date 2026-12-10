@@ -221,7 +221,7 @@
     "href": "resume.html",
     "title": "Resume",
     "section": "",
-    "text": "Download PDF ↓\n\n\nYour browser can’t display the PDF here. Download the resume instead.\n\n\n\n\n\n\n\n\nNoteHow this resume is built\n\n\n\n\n\nThe CV source is cv/cv.Rmd, written in R Markdown with the vitae package and the awesomecv template. Each section is a tibble rendered with detailed_entries() or brief_entries(), so updating the resume means editing a table and re-knitting the PDF.\n\n\n\n\n\n\n Back to top"
+    "text": "Download PDF ↓\n\n\nYour browser can’t display the PDF here. Download the resume instead.\n\n\n\n\n\n Back to top"
   },
   {
     "objectID": "digital-marketing.html",
