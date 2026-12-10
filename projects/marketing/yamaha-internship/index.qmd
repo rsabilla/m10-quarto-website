@@ -58,31 +58,25 @@ I designed a set of concert percussion brochures as web resources for Yamaha, wi
 ::: {.g-col-12 .g-col-md-4}
 **Middle School**
 
-::: {layout-ncol=2}
-![Middle School cover](brochures/middle-school-cover.jpg){group="brochures" fig-alt="Middle School Concert Percussion brochure cover"}
+![](brochures/middle-school-cover.jpg){group="brochures" fig-alt="Middle School Concert Percussion brochure cover" .brochure-page}
 
-![Middle School "Our Legacy" page](brochures/middle-school-legacy.jpg){group="brochures" fig-alt="Middle School brochure Our Legacy page"}
-:::
+![](brochures/middle-school-legacy.jpg){group="brochures" fig-alt="Middle School brochure Our Legacy page" .brochure-page}
 :::
 
 ::: {.g-col-12 .g-col-md-4}
 **High School**
 
-::: {layout-ncol=2}
-![High School cover](brochures/high-school-cover.jpg){group="brochures" fig-alt="High School Concert Percussion brochure cover"}
+![](brochures/high-school-cover.jpg){group="brochures" fig-alt="High School Concert Percussion brochure cover" .brochure-page}
 
-![High School "Our Legacy" page](brochures/high-school-legacy.jpg){group="brochures" fig-alt="High School brochure Our Legacy page"}
-:::
+![](brochures/high-school-legacy.jpg){group="brochures" fig-alt="High School brochure Our Legacy page" .brochure-page}
 :::
 
 ::: {.g-col-12 .g-col-md-4}
 **Collegiate**
 
-::: {layout-ncol=2}
-![Collegiate cover](brochures/college-cover.jpg){group="brochures" fig-alt="Collegiate Concert Percussion brochure cover"}
+![](brochures/college-cover.jpg){group="brochures" fig-alt="Collegiate Concert Percussion brochure cover" .brochure-page}
 
-![Collegiate "Our Legacy" page](brochures/college-legacy.jpg){group="brochures" fig-alt="Collegiate brochure Our Legacy page"}
-:::
+![](brochures/college-legacy.jpg){group="brochures" fig-alt="Collegiate brochure Our Legacy page" .brochure-page}
 :::
 
 :::
