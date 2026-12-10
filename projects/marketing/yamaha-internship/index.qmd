@@ -1,8 +1,8 @@
 ---
 title: "Drums & Percussion Marketing at Yamaha"
-description: "Brochure design, SEO landing-page edits, competitive pricing analysis, Amazon listing optimization, and DCI Championship social content."
+description: "A DCI Championship Week campaign with 83K video views, a published Yamaha blog article, brochure design, SEO, pricing analysis, and Amazon listing optimization."
 date: 2025-10-01
-categories: [Brand Development, Market Positioning, SEO, E-commerce, Content Strategy]
+categories: [Brand Development, Social Campaign, Content Writing, SEO, E-commerce]
 image: thumbnail.png
 ---
 
@@ -18,7 +18,7 @@ image: thumbnail.png
 ::: {.card-box}
 **📘 Targeted brochure**
 
-Created a percussion brochure featuring Yamaha products for musicians from middle school through college, supporting brand outreach and educational engagement.
+Designed a set of percussion brochures as web resources, with separate versions for middle school, high school, and collegiate programs, each featuring lifestyle photos and Yamaha's mission statement.
 :::
 :::
 
@@ -48,8 +48,48 @@ Improved product descriptions and visuals for the drum and percussion lines to b
 
 :::
 
-## Social Campaign: DCI Championship Week
+## Social Campaign: DCI Championship Week (2025)
 
-Led social media content planning for **Drum Corps International Championship Week**: collected content, wrote captions, and scheduled posts with the social media team, using Excel to manage the calendar and track engagement.
+A week-long Instagram campaign on Drum Corps International's channel celebrating the **40-year anniversary of the Yamaha and DCI partnership**. It ran 7 days straight with daily posts: four videos and three photo posts. I wrote the copy and curated the creative assets for every post so the week told one cohesive story, then worked with the social team to schedule it and used Excel to manage the calendar and track engagement.
 
-**Skills:** brand development, market positioning, SEO, eCommerce, copywriting, Excel
+::: {.grid}
+
+::: {.g-col-6 .g-col-md-3}
+::: {.card-box .text-center}
+### 200K
+DCI Instagram audience reached
+:::
+:::
+
+::: {.g-col-6 .g-col-md-3}
+::: {.card-box .text-center}
+### 83K
+video views
+:::
+:::
+
+::: {.g-col-6 .g-col-md-3}
+::: {.card-box .text-center}
+### 10,874
+total likes
+:::
+:::
+
+::: {.g-col-6 .g-col-md-3}
+::: {.card-box .text-center}
+### 44.3K
+views on the top Reel
+:::
+:::
+
+:::
+
+The four campaign videos earned **15.4K, 44.3K, 12K, and 15.7K+ views** on @dciphotos.
+
+## Published Article: The Legacy of Fred Sanford
+
+I wrote a feature for Yamaha's music educator blog on **Fred Sanford**, a drum corps legend and former Yamaha team member whose name is on DCI's award for the best percussion section. The piece ties Yamaha's history to the DCI audience ahead of Championship Week.
+
+[Read the article on Yamaha Hub →](https://hub.yamaha.com/?p=60339){.btn .btn-outline-primary target="_blank"}
+
+**Skills:** brand development, market positioning, SEO, eCommerce, copywriting, content writing, campaign planning, Excel

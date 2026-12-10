@@ -11,6 +11,7 @@ image: images/ron-headshot.jpg
 
 ::: {.text-center}
 [<i class="bi bi-github"></i> GitHub](https://github.com/rsabilla){.btn .btn-outline-primary .btn-sm}
+[<i class="bi bi-linkedin"></i> LinkedIn](https://www.linkedin.com/in/ronstephensabilla){.btn .btn-outline-primary .btn-sm}
 [<i class="bi bi-envelope"></i> Email](mailto:ron.wnrs@gmail.com){.btn .btn-outline-primary .btn-sm}
 :::
 :::
