@@ -4,6 +4,7 @@ description: "A DCI Championship Week campaign with 83K video views, a published
 date: 2025-10-01
 categories: [Brand Development, Social Campaign, Content Writing, SEO, E-commerce]
 image: thumbnail.png
+lightbox: true
 ---
 
 ## Role
@@ -43,6 +44,44 @@ Compared Yamaha's pricing against key competitors in Excel to evaluate market po
 **🛒 Amazon listing optimization**
 
 Improved product descriptions and visuals for the drum and percussion lines to boost clarity, engagement, and conversion.
+:::
+:::
+
+:::
+
+## Percussion Brochures
+
+I designed a set of concert percussion brochures as web resources for Yamaha, with a version for each stage of a student's music journey. Each one pairs a lifestyle cover photo with an "Our Legacy" page whose copy speaks to that audience, from building confidence in middle school to performing at the highest level in college. *Click any page to enlarge.*
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
+**Middle School**
+
+::: {layout-ncol=2}
+![Middle School cover](brochures/middle-school-cover.jpg){group="brochures" fig-alt="Middle School Concert Percussion brochure cover"}
+
+![Middle School "Our Legacy" page](brochures/middle-school-legacy.jpg){group="brochures" fig-alt="Middle School brochure Our Legacy page"}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+**High School**
+
+::: {layout-ncol=2}
+![High School cover](brochures/high-school-cover.jpg){group="brochures" fig-alt="High School Concert Percussion brochure cover"}
+
+![High School "Our Legacy" page](brochures/high-school-legacy.jpg){group="brochures" fig-alt="High School brochure Our Legacy page"}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+**Collegiate**
+
+::: {layout-ncol=2}
+![Collegiate cover](brochures/college-cover.jpg){group="brochures" fig-alt="Collegiate Concert Percussion brochure cover"}
+
+![Collegiate "Our Legacy" page](brochures/college-legacy.jpg){group="brochures" fig-alt="Collegiate brochure Our Legacy page"}
 :::
 :::
 
